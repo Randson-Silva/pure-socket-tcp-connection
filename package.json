@@ -1,0 +1,16 @@
+{
+  "name": "tcp-calculator",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "dev:server": "ts-node src/server/server.ts",
+    "dev:client": "ts-node src/client/client.ts",
+    "start:server": "node dist/server/server.js",
+    "start:client": "node dist/client/client.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.7",
+    "ts-node": "^11.5.1",
+    "typescript": "^5.6.3"
+  }
+}
